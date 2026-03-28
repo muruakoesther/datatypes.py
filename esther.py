@@ -1,0 +1,2 @@
+firstname="esther"
+print(firstname)
